@@ -8,13 +8,15 @@
 
 ### Video Walkthrough
 
-<!-- Replace the placeholder below after recording on your iPhone (Control Center -> Screen Recording) -->
-<!-- Option A (GitHub drag-and-drop MP4): paste the uploaded GitHub asset URL on its own line -->
-<!-- Option B (GIF preview): ![BoloSplit iOS Demo](docs/media/demo.gif) -->
+<p align="center">
+  <a href="docs/media/app-walkthrough.mp4">
+    <img src="docs/media/voice-demo.gif" width="260" alt="BoloSplit Voice AI Demo" />
+  </a>
+</p>
 
-| Voice Expense Logging & TTS Demo | Full App Walkthrough |
-| :---: | :---: |
-| *Add voice-overlay demo video / GIF here (`docs/media/voice-demo.gif`)* | *Add end-to-end iPhone walkthrough video here* |
+<p align="center">
+  <a href="docs/media/app-walkthrough.mp4"><strong>▶ Watch Full App Walkthrough Video (1:51 MP4 with Audio)</strong></a>
+</p>
 
 ### Screenshots
 
